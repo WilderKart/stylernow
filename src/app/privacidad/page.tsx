@@ -17,7 +17,7 @@ export default function PrivacyPage() {
                 <div className="space-y-8 text-secondary-text leading-relaxed font-medium">
                     <section className="space-y-4">
                         <h2 className="text-2xl font-bold text-main-text">0. Responsable del Tratamiento</h2>
-                        <p>El responsable del tratamiento de sus datos personales es Tawilstack, NIT 902127652, con domicilio en CL 15B # 20-79, Candelaria, Valle del Cauca, Colombia. Para consultas o para ejercer sus derechos, escriba a equipo@stylernow.com o llame al +57 300 729 6067.</p>
+                        <p>El responsable del tratamiento de sus datos personales es Tawilstack S.A.S, NIT 902127652, con domicilio en CL 15B # 20-79, Candelaria, Valle del Cauca, Colombia. Para consultas o para ejercer sus derechos, escriba a equipo@stylernow.com o llame al +57 300 729 6067.</p>
                     </section>
 
                     <section className="space-y-4">

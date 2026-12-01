@@ -16,13 +16,13 @@ export default function ContactPage() {
 
                 <div className="space-y-6">
                     <h1 className="text-4xl md:text-5xl font-black text-main-text">Contacto</h1>
-                    <p className="text-secondary-text">Stylernow es un producto de Tawilstack.</p>
+                    <p className="text-secondary-text">Stylernow es un producto de Tawilstack S.A.S.</p>
                 </div>
 
                 <div className="grid md:grid-cols-2 gap-10 text-secondary-text leading-relaxed font-medium">
                     <section className="space-y-3">
                         <h2 className="text-2xl font-bold text-main-text">Empresa responsable</h2>
-                        <p><span className="text-main-text font-bold">Razón social:</span> Tawilstack</p>
+                        <p><span className="text-main-text font-bold">Razón social:</span> Tawilstack S.A.S</p>
                         <p><span className="text-main-text font-bold">NIT:</span> 902127652</p>
                         <p><span className="text-main-text font-bold">Dirección:</span> CL 15B # 20-79, Candelaria, Valle del Cauca, Colombia</p>
                     </section>
