@@ -17,7 +17,7 @@ export default function TermsPage() {
                 <div className="space-y-8 text-secondary-text leading-relaxed font-medium">
                     <section className="space-y-4">
                         <h2 className="text-2xl font-bold text-main-text">0. Responsable del Servicio</h2>
-                        <p>Stylernow es un producto de Tawilstack, NIT 902127652, con domicilio en CL 15B # 20-79, Candelaria, Valle del Cauca, Colombia. Contacto: equipo@stylernow.com · +57 300 729 6067.</p>
+                        <p>Stylernow es un producto de Tawilstack S.A.S, NIT 902127652, con domicilio en CL 15B # 20-79, Candelaria, Valle del Cauca, Colombia. Contacto: equipo@stylernow.com · +57 300 729 6067.</p>
                     </section>
 
                     <section className="space-y-4">
