@@ -14,6 +14,11 @@ export default function Footer() {
                         <p className="text-gray-400 text-lg font-medium opacity-60 leading-relaxed">
                             Stylernow — The operating system for modern barbershops.
                         </p>
+                        <div className="text-xs font-bold text-gray-500 opacity-60 leading-relaxed">
+                            <p>Stylernow es un producto de Tawilstack.</p>
+                            <p>NIT 902127652 · CL 15B # 20-79, Candelaria, Valle del Cauca, Colombia</p>
+                            <p>+57 300 729 6067</p>
+                        </div>
                     </div>
 
                     <div className="grid grid-cols-2 gap-20">
@@ -49,7 +54,7 @@ export default function Footer() {
 
                 <div className="pt-16 border-t border-secondary-accent/5 flex flex-col md:flex-row justify-between items-center gap-10">
                     <p className="text-[10px] font-black uppercase tracking-[0.4em] text-gray-500 opacity-40">
-                        © 2026 Stylernow. Private Access Only.
+                        © 2026 Tawilstack. Stylernow es una marca de Tawilstack. Private Access Only.
                     </p>
                     <div className="flex items-center gap-8 opacity-40 grayscale pointer-events-none">
                         <ShieldCheck size={20} />
