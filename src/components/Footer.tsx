@@ -39,6 +39,12 @@ export default function Footer() {
                                 >
                                     Inversión
                                 </a>
+                                <a
+                                    href="/contacto"
+                                    className="hover:text-orange-400 transition-colors transition-all"
+                                >
+                                    Contacto
+                                </a>
                             </div>
                         </div>
                         <div className="space-y-6">
