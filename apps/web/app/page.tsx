@@ -47,6 +47,14 @@ export default function Home() {
           <SpecialistCard name="Jane Cooper" rating={4.9} imageColor="bg-slate-800" />
         </div>
       </section>
+
+      {/* Footer */}
+      <footer className="mt-8 pt-6 border-t border-gray-200 text-xs text-gray-500 flex flex-col gap-1">
+        <p className="font-semibold text-gray-700">Stylernow es un producto de Tawilstack.</p>
+        <p>NIT 902127652 · CL 15B # 20-79, Candelaria, Valle del Cauca, Colombia</p>
+        <p>+57 300 729 6067</p>
+        <p className="mt-2">© 2026 Tawilstack. Stylernow es una marca de Tawilstack.</p>
+      </footer>
     </main>
   );
 }
